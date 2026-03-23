@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <p>
+        <pre>
+Задание 04
+- Викторина
+    
+    Покажи пользователю 3 вопроса через. Например:
+    
+    - Столица Франции?
+    - 2 + 2?
+    - Цвет неба?
+    
+    Считай количество правильных ответов и в конце
+    выведи результат: 
+    "Вы набрали 2 из 3"
+        </pre>
+    </p>
+    
+    <ul class="list">
+        <li class="list__question" id="question-one">
+            <label id="label1" for="text1">Столица Франции?</label>
+            <input type="text" id="text1">
+            
+        </li>
+        <li class="list__question hidden" id="question-two">
+            <label id="label2" for="text2">2+2</label>
+            <input type="text" id="text2">
+            
+        </li>
+        <li class="list__question hidden" id="question-three">
+            <label id="label3" for="text3">Цвет неба?</label>
+            <input type="text" id="text3">
+            <p class="answer3"></p>
+        </li>
+    </ul>
+    
+
+    <a href="../index.html">В меню</a>
+    <script src="./script_04.js"></script>
+</body>
+</html>
